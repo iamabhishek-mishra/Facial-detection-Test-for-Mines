@@ -2,9 +2,9 @@
 
 Complete system for sleepiness detection, fatigue monitoring, and attendance management with photo capture for workers/miners.
 
-## 🎯 Two Modes Available
+## Two Modes Available
 
-### 1. Attendance System (NEW!) ⭐
+### 1. Attendance System (NEW!) 
 **File:** `attendance_system.py`
 
 Complete attendance management with:
@@ -27,7 +27,7 @@ Individual sleepiness monitoring:
 - ✅ Session logging
 - ✅ No attendance tracking
 
-## 🚀 Quick Start
+##  Quick Start
 
 ```bash
 # Install dependencies
@@ -41,7 +41,7 @@ python attendance_system.py  # Attendance mode
 python windows_app.py        # Personal mode
 ```
 
-## 🎯 Features
+## Features
 
 ### Sleepiness Detection (7 States)
 1. **Alert** (100) - Fully awake and focused
@@ -53,23 +53,23 @@ python windows_app.py        # Personal mode
 7. **Microsleep** (0) - Critical - eyes closing involuntarily
 
 ### Real-time Monitoring
-- 👁️ **Eye Aspect Ratio (EAR)** - Measures eye openness (0.15-0.30)
-- 👀 **Blink Rate** - Tracks blinks per minute (normal: 15-20)
-- 🥱 **Yawn Detection** - Counts yawning frequency
-- 🤕 **Head Pose** - Detects head tilting/nodding
-- ⚠️ **Fatigue Indicators** - Lists specific warning signs
+-  **Eye Aspect Ratio (EAR)** - Measures eye openness (0.15-0.30)
+-  **Blink Rate** - Tracks blinks per minute (normal: 15-20)
+-  **Yawn Detection** - Counts yawning frequency
+-  **Head Pose** - Detects head tilting/nodding
+-  **Fatigue Indicators** - Lists specific warning signs
 
 ### Object Detection & Appearance
-- 👔 **Clothing Detection** - Identifies ties, formal wear, accessories
-- 💼 **Work Items** - Detects laptops, keyboards, books, cups
-- 📱 **Distractions** - Identifies phones, TV, games
-- 📊 **Professional Score** - 0-100 rating based on appearance
-- 🎨 **Appearance Level** - Professional, Business Casual, Casual, Informal
+-  **Clothing Detection** - Identifies ties, formal wear, accessories
+-  **Work Items** - Detects laptops, keyboards, books, cups
+-  **Distractions** - Identifies phones, TV, games
+-  **Professional Score** - 0-100 rating based on appearance
+-  **Appearance Level** - Professional, Business Casual, Casual, Informal
 
 ### User Interface
 - Beautiful GUI with real-time metrics
 - Color-coded status indicators (Green/Yellow/Orange/Red)
-- Visual popup alerts when drowsy
+- Visual pop-up alerts when drowsy
 - Session logging to JSON file
 - Completely offline and private
 
@@ -108,7 +108,7 @@ EAR = (|p2-p6| + |p3-p5|) / (2 * |p1-p4|)
 - 40-59: Casual
 - 0-39: Informal
 
-## 🎮 Use Cases
+## Use Cases
 
 ### 1. Driver Safety
 - Detect drowsy driving before accidents
@@ -135,7 +135,7 @@ EAR = (|p2-p6| + |p3-p5|) / (2 * |p1-p4|)
 - Maintain healthy gaming habits
 - Optimize performance
 
-## 💻 Installation
+##  Installation
 
 ### Requirements
 - Windows 7/8/10/11
@@ -168,7 +168,7 @@ wget https://raw.githubusercontent.com/pjreddie/darknet/master/cfg/yolov3-tiny.c
 
 Without YOLO, the system uses simple color/shape detection (70-80% accuracy).
 
-## 🖥️ Using the Application
+## Using the Application
 
 ### Starting
 1. Run `python windows_app.py`
@@ -199,10 +199,10 @@ Without YOLO, the system uses simple color/shape detection (70-80% accuracy).
 ### Alerts
 
 **Color Coding:**
-- 🟢 Green: Alert/Normal (Safe)
-- 🟡 Yellow: Slightly Tired (Caution)
-- 🟠 Orange: Tired/Very Tired (Warning)
-- 🔴 Red: Drowsy/Microsleep (Danger!)
+-  Green: Alert/Normal (Safe)
+-  Yellow: Slightly Tired (Caution)
+-  Orange: Tired/Very Tired (Warning)
+-  Red: Drowsy/Microsleep (Danger!)
 
 **Popup Alerts:**
 - Appear when drowsiness detected
@@ -223,7 +223,7 @@ All sessions saved to `sleepiness_log.json`:
 }
 ```
 
-## 📦 Building Windows Executable
+## Building Windows Executable
 
 Create standalone .exe that runs without Python:
 
@@ -244,7 +244,7 @@ The .exe file:
 - ~50-100MB file size
 - Completely portable
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Camera Not Working
 - Grant camera permissions in Windows Settings
@@ -284,7 +284,7 @@ pip install --upgrade pillow
 pip install numpy
 ```
 
-## ⚙️ Customization
+##  Customization
 
 ### Adjust Sensitivity
 
@@ -313,7 +313,7 @@ if obj_name in self.distraction_items:
     analysis['professional_score'] -= 5  # Default: 10
 ```
 
-## 📁 Files
+## Files
 
 **Core Application:**
 - `windows_app.py` - Main GUI application
@@ -329,7 +329,7 @@ if obj_name in self.distraction_items:
 **Documentation:**
 - `README.md` - This file
 
-## 🔒 Privacy & Security
+## Privacy & Security
 
 - All processing done locally on your computer
 - No internet connection required
@@ -338,7 +338,7 @@ if obj_name in self.distraction_items:
 - Camera only active during monitoring
 - You control what's visible in frame
 
-## ⚠️ Safety Notice
+## Safety Notice
 
 **Important:**
 - This is a monitoring tool, not a medical device
@@ -347,7 +347,7 @@ if obj_name in self.distraction_items:
 - If feeling drowsy, stop activity immediately
 - Consult medical professional for sleep disorders
 
-## 📊 Performance
+##  Performance
 
 - **CPU Usage**: 10-20%
 - **RAM Usage**: 100-200MB
@@ -358,30 +358,30 @@ if obj_name in self.distraction_items:
 ## 🎓 Tips for Best Results
 
 ### Lighting
-✅ Good, even lighting
-✅ Face light source
-✅ Avoid backlighting
-✅ Avoid shadows on face
+ Good, even lighting
+ Face light source
+ Avoid backlighting
+ Avoid shadows on face
 
 ### Camera Position
-✅ Eye level with camera
-✅ 1-2 feet distance
-✅ Stable mount
-✅ Show upper body
+ Eye level with camera
+ 1-2 feet distance
+ Stable mount
+ Show upper body
 
 ### Environment
-✅ Quiet space
-✅ Minimal distractions
-✅ Comfortable temperature
-✅ Clean background
+ Quiet space
+ Minimal distractions
+ Comfortable temperature
+ Clean background
 
 ### Personal
-✅ Face camera directly
-✅ Keep face visible
-✅ Remove glasses (if possible)
-✅ Maintain good posture
+ Face camera directly
+ Keep face visible
+ Remove glasses (if possible)
+ Maintain good posture
 
-## 📞 Support
+##  Support
 
 For issues:
 1. Check troubleshooting section above
@@ -389,7 +389,7 @@ For issues:
 3. Test camera with other apps
 4. Check system requirements
 
-## 📄 License
+##  License
 
 For personal and educational use. Ensure compliance with local privacy laws when monitoring others.
 
@@ -400,5 +400,6 @@ For personal and educational use. Ensure compliance with local privacy laws when
 **Status**: Production Ready
 
 **Ready to start?** Run: `python windows_app.py`
-#   F a c i a l - d e t e c t i o n - T e s t - f o r - M i n e s  
+#   F a c i a l - d e t e c t i o n - T e s t - f o r - M i n e s 
+ 
  
