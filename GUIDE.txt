@@ -1,0 +1,59 @@
+================================================================================
+SLEEPINESS & FATIGUE DETECTION SYSTEM - QUICK GUIDE
+================================================================================
+
+INSTALLATION:
+1. Install Python 3.8+ from python.org
+2. Run: pip install opencv-python numpy pillow
+   OR double-click: install.bat
+
+USAGE:
+1. Run: python windows_app.py
+   OR double-click: quick_start.py
+2. Click "Start Monitoring"
+3. Position yourself in front of camera
+
+FEATURES:
+- Detects 7 sleepiness states (Alert to Microsleep)
+- Monitors eye openness, blink rate, yawns, head position
+- Detects objects and analyzes appearance
+- Professional scoring (0-100)
+- Visual alerts when drowsy
+- Session logging
+
+ALERTS:
+Green  = Alert/Normal (Safe)
+Yellow = Slightly Tired (Caution)
+Orange = Tired (Warning)
+Red    = Drowsy/Microsleep (Danger!)
+
+BUILD EXECUTABLE:
+Run: build_windows_app.bat
+Output: dist/SleepinessMonitor.exe (runs without Python)
+
+TROUBLESHOOTING:
+- Camera not working? Grant permissions, close other apps
+- Low accuracy? Improve lighting, face camera directly
+- Performance issues? Close other applications
+
+FILES:
+windows_app.py         - Main application
+enhanced_detector.py   - Sleepiness detection
+object_detector.py     - Object detection
+quick_start.py         - Quick launcher
+install.bat            - Installer
+build_windows_app.bat  - Build .exe
+requirements.txt       - Dependencies
+README.md              - Full documentation
+
+PRIVACY:
+- All processing done locally
+- No internet required
+- No data sent anywhere
+- Logs stored on your computer only
+
+For full documentation, see README.md
+
+================================================================================
+Ready? Run: python windows_app.py
+================================================================================
